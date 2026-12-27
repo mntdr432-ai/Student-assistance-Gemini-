@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">مساعد المحاضرة</string>
+    <string name="app_subtitle">LectureAI – المساعد الدراسي الذكي</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_transcript">التفريغ</string>
+    <string name="nav_history">المحاضرات</string>
+
+    <!-- Status -->
+    <string name="status_ready">جاهز</string>
+    <string name="status_recording">يسجل الآن</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_stopped">متوقف</string>
+    <string name="status_offline">دون إنترنت</string>
+    <string name="status_online">متصل</string>
+
+    <!-- Actions -->
+    <string name="action_start_smart_lecture">بدء المحاضرة الذكية</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_stop_save">إنهاء وحفظ</string>
+    <string name="action_export_word">تصدير Word</string>
+    <string name="action_share_word">مشاركة Word</string>
+    <string name="action_add_notes">إضافة ملزمة (PDF / DOCX)</string>
+    <string name="action_retry_failed">إعادة معالجة الفاشلة</string>
+    <string name="action_save_changes">حفظ التعديلات</string>
+    <string name="action_ask_question">اسأل الآن</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">تسجيل المحاضرة الذكية</string>
+    <string name="notification_channel_desc">يبقي التسجيل مستمراً أثناء معالجة الصوت والبحث عن الإجابات</string>
+    <string name="notification_recording_title">مساعد المحاضرة يسجل الآن</string>
+    <string name="notification_paused_title">تم إيقاف التسجيل مؤقتاً</string>
+    <string name="notification_recording_text">يتم تحليل الصوت واكتشاف الأسئلة تلقائياً في الخلفية</string>
+
+    <!-- Accessibility -->
+    <string name="cd_app_logo">شعار مساعد المحاضرة</string>
+    <string name="cd_record_button">زر بدء أو إيقاف تسجيل المحاضرة</string>
+    <string name="cd_pause_button">إيقاف مؤقت أو استئناف التسجيل</string>
+    <string name="cd_stop_button">إنهاء وحفظ المحاضرة</string>
+    <string name="cd_delete_item">حذف العنصر</string>
+    <string name="cd_export_docx">تصدير إلى ملف Word</string>
+    <string name="cd_retry_chunk">إعادة معالجة المقطع الصوتي</string>
+    <string name="cd_waveform">مؤشر مستوى الصوت المباشر</string>
+</resources>

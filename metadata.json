@@ -1,0 +1,6 @@
+{
+  "name": "مساعد المحاضرة",
+  "description": "مساعد دراسي ذكي للمحاضرات الجامعية يسجل الصوت باستمرار، يحوّل الكلام إلى نص عربي، يكتشف الأسئلة ويجيب من الملازم أو بالذكاء الاصطناعي، ويصدّر التفريغ إلى Word DOCX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
